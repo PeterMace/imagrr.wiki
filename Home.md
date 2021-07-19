@@ -4,7 +4,7 @@ Imagrr, a [flickr] clone, is a social media application that allows users to
 publicly share their photos and organize them into albums. Other users can post comments on their photos.
 
 
-Technologies Used
+Technologies Used:
  * Front-end: React, Redux, Ajax, CSS. CSS frameworks were not used, only pure CSS.
  * Back-end: Express, Sequelize, Postgres
  * Hosting: Heroku
