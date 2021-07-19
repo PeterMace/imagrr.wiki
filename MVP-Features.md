@@ -4,7 +4,7 @@ Imagrr, a Flickr clone. Is a website for users to upload photos, manage photo al
 
    * Users can sign up, log in, and log out.
    * Users can use a demo login to try the site.
-   * Users can't use certain features without logging in (like ask parenting questions and voting on posts).
+   * Users can't use certain features without logging in (like post questions and voting on posts).
    * Logged-in users are directed to their profile page which displays their posts.
    * Logged out users are directed to a page displaying several recent posts. 
 
@@ -13,7 +13,7 @@ Imagrr, a Flickr clone. Is a website for users to upload photos, manage photo al
     * Logged in users can edit their photos' descriptions and delete their own photos.
 
 3. Manage Photo Albums
-    * A logged-in user can manage for their albums(add and delete the photos) and delete the whole album.
+    * A logged-in user can manage their albums(add and delete individual photos) and delete the whole album.
    
 4. Post comments
     * Logged in users can post comments on photos.
