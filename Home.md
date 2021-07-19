@@ -21,7 +21,7 @@ Schema of the PostgresQL database
 
 [flickr]: https://www.flickr.com/
 
-[Feature List]: ./MVP-List
+[Feature List]: ./MVP-Features
 
 [Database Schema]: ./Database-Schema
 
