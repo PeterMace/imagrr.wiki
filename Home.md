@@ -5,9 +5,9 @@ publicly share their photos and organize them into albums. Other users can post 
 
 
 Technologies Used
-    * Front-end: React, Redux, Ajax, CSS. CSS frameworks were not used, only pure CSS.
-    * Back-end: Express, Sequelize, Postgres
-    * Hosting: Heroku
+ * Front-end: React, Redux, Ajax, CSS. CSS frameworks were not used, only pure CSS.
+ * Back-end: Express, Sequelize, Postgres
+ * Hosting: Heroku
 
 
 ## [Feature List]
