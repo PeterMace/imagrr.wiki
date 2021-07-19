@@ -1,8 +1,8 @@
 Welcome to the imagrr wiki!
 
-Parenting Matters, a [flickr] clone, is a social media application that allows users to
-publicly share their questions about parenting. Other users can provide answers to their questions and feedback via upvotes/downvotes.
-Description:
+Imagrr, a [flickr] clone, is a social media application that allows users to
+publicly share their photos and organize them into albums. Other users can post comments on their photos.
+
 
 Technologies Used
     * Front-end: React, Redux, Ajax, CSS. CSS frameworks were not used, only pure CSS.
