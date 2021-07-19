@@ -35,7 +35,7 @@
 
 * `userId` references `users` table
 
-# AlbumPhotoss
+# AlbumPhotos
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 |photoId|integer|not null, foreign key|
