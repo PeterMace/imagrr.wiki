@@ -1,4 +1,4 @@
-![DatabaseSchema](https://i.imgur.com/eWuTgOx.png)
+![DatabaseSchema](https://i.imgur.com/pZApnLU.png)
 
 # Users
 | Column Name   | Data Type     | Details       |
