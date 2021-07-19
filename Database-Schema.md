@@ -45,6 +45,7 @@
 
 * `photoId` references `photos` table
 * `userId` references `users` table
+* Unique index on `[userId, photoId]`
 
 # Comments
 | Column Name   | Data Type     | Details       |
@@ -58,5 +59,4 @@
 
 * `userId` references `users` table
 * `photoId` references `photos` table
-* Unique index on `[userId, questionId]`
-* Unique index on `[userId, answerId]`
+
