@@ -19,7 +19,7 @@ List of features needed for the minimum viable product, MVP
 Schema of the PostgresQL database
 
 
-[stackoverflow]: https://www.flickr.com/
+[flickr]: https://www.flickr.com/
 
 [Feature List]: ./MVP-List
 
