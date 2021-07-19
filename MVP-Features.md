@@ -13,7 +13,7 @@ Imagrr, a Flickr clone. Is a website for users to upload photos, manage photo al
     * Logged in users can edit their photos' descriptions and delete their own photos.
 
 3. Manage Photo Albums
-    * A logged-in user can manage for the photos in their albums(add and delete) and delete the whole album.
+    * A logged-in user can manage for their albums(add and delete the photos) and delete the whole album.
    
 4. Post comments
     * Logged in users can post comments on photos.
