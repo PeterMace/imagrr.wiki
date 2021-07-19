@@ -1,18 +1,18 @@
-![DatabaseSchema](https://i.imgur.com/Wltq9ru.png)
+![DatabaseSchema](https://imgur.com/a/p6OYJk3)
 
 # Users
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | username  | string | not null |
-| hashed_password  | binary string | not null |
 | email  | string  | not null, indexed, unique  |
+| hashed_password  | binary string | not null |
 | created_at  | datetime | not null  |
 | updated_at  | datetime | not null  |
 
 * index on `email, unique: true`
 
-# Questions
+# Photos
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 |id|	integer|	not null, primary key|
@@ -24,7 +24,7 @@
 
 * `userId` references `users` table
 
-# Answers
+# Albums
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 |id	|integer|	not null, primary key|
@@ -37,7 +37,7 @@
 * `userId` references `users` table
 * `questionId` references `questions` table
 
-# up/down Votes
+# Comments
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 |id	|integer	|not null, primary key|
