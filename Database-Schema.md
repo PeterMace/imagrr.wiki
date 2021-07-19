@@ -16,9 +16,9 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 |id|	integer|	not null, primary key|
-|title|	string	|not null|
-|content|	string	|not null|
 |userId|	integer	|not null, foreign key|
+|title|	string	|not null|
+|description|	string	|nullable|
 |created_at|	datetime|	not null|
 |updated-at|	datetime|	not null|
 
@@ -28,25 +28,35 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 |id	|integer|	not null, primary key|
-|content|	string|	not null|
 |userId	|integer	|not null, foreign key|
-|questionId|	integer	|not null, foreign key|
+|description|	string|	nullable|
 |created_at|	datetime|	not null|
 |updated-at|	datetime|	not null|
 
 * `userId` references `users` table
-* `questionId` references `questions` table
+
+# AlbumPhotoss
+| Column Name   | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+|photoId|integer|not null, foreign key|
+|userId	|integer|not null, foreign key|
+|created_at|	datetime|	not null|
+|updated-at|	datetime|	not null|
+
+* `photoId` references `photos` table
+* `userId` references `users` table
 
 # Comments
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 |id	|integer	|not null, primary key|
 |userId|	integer	|not null, indexed, foreign key|
-|questionId|	integer	|indexed, foreign key|
-|answerId|	integer|	indexed, foreign key, Unique|
+|photoId|	integer	|indexed, foreign key|
+|content|	string|not null|
+|created_at|	datetime|	not null|
+|updated-at|	datetime|	not null|
 
 * `userId` references `users` table
-* `questionId` references `questions` table
-* `answerId` references `answers` table
+* `photoId` references `photos` table
 * Unique index on `[userId, questionId]`
 * Unique index on `[userId, answerId]`
