@@ -19,10 +19,7 @@ Imagrr, a Flickr clone. Is a website for users to upload photos, manage photo al
     * Logged in users can post comments on photos.
     * Logged in users can edit and delete their comments on a photo.
    
-5. Technologies Used
-    * Front-end: React, Redux, Ajax, CSS. CSS frameworks were not used, only pure CSS.
-    * Back-end: Express, Sequelize, Postgres
-    * Hosting: Heroku
+
 
 
 
