@@ -39,7 +39,7 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 |photoId|integer|not null, foreign key|
-|userId	|integer|not null, foreign key|
+|albumId	|integer|not null, foreign key|
 |createdAt  |	datetime|	not null|
 |updatedAt  |	datetime|	not null|
 
