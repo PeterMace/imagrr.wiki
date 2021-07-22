@@ -29,6 +29,7 @@
 | ------------- | ------------- | ------------- |
 |id	|integer|	not null, primary key|
 |userId	|integer	|not null, foreign key|
+|title|	string|	not null|
 |description|	string|	nullable|
 |createdAt  |	datetime|	not null|
 |updatedAt  |	datetime|	not null|
